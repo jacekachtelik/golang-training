@@ -1,0 +1,3 @@
+Gross Profit: 650.00 PLN
+Net Profit: 500.50 PLN
+Ratio: 1.2987

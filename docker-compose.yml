@@ -1,0 +1,13 @@
+services:
+  golang:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: golang-training
+    container_name: golang-training
+    volumes:
+      - ./src:/go/src/app
+    working_dir: /go/src/app
+    tty: true
+    stdin_open: true
+    command: bash
