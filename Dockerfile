@@ -1,4 +1,4 @@
-FROM golang:1.22-bullseye
+FROM golang:1.26-bookworm
 
 WORKDIR /go/src/app
 
