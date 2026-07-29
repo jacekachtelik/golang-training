@@ -40,6 +40,21 @@ docker compose exec golang bash
 
 4. W kontenerze możesz wykonywać standardowe polecenia Go, np. `go run`, `go test`, `go mod tidy`.
 
+## Makefile
+
+W katalogu głównym projektu znajduje się także plik `Makefile`, który upraszcza operacje z Dockerem:
+
+```bash
+make build
+make up
+make down
+make shell
+make run cmd="go run /go/src/app/01-basics/app.go"
+make logs
+```
+
+Domyślnie `make shell` otwiera powłokę w uruchomionym serwisie, a `make run` wykonuje pojedyncze polecenie w tymczasowym kontenerze.
+
 ## Przykłady uruchamiania komend Go w Dockerze
 
 ### Uruchomienie pojedynczego programu
